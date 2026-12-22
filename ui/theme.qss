@@ -1,0 +1,45 @@
+QWidget {
+    background: #101625;
+    color: #e8edf8;
+    font-size: 12px;
+}
+QFrame#card {
+    background: #1b2540;
+    border: 1px solid #354568;
+    border-radius: 12px;
+}
+QPushButton {
+    background: #253455;
+    border: 1px solid #41567b;
+    border-radius: 7px;
+    padding: 9px;
+}
+QPushButton:hover { background: #344d7c; }
+QPushButton:checked {
+    background: #50418d;
+    border: 1px solid #8d74d8;
+    font-weight: bold;
+}
+QPushButton:disabled { color: #75819a; }
+QLineEdit, QComboBox, QPlainTextEdit, QSpinBox, QTableWidget {
+    background: #171f33;
+    border: 1px solid #34425f;
+    border-radius: 5px;
+    padding: 5px;
+}
+QHeaderView::section {
+    background: #263451;
+    color: #dfe8fa;
+    padding: 6px;
+}
+QLabel#version {
+    color: #8292b3;
+    font-size: 11px;
+    padding: 6px;
+}
+QTableWidget::item:alternate { background: #202c45; }
+QTableWidget::item:selected { background: #38578b; }
+QProgressBar { border: 1px solid #34425f; text-align: center; }
+QProgressBar::chunk { background: #39b8ef; }
+QLabel#big { font-size: 24px; font-weight: bold; color: #64d6fa; }
+QLabel#heading { font-size: 20px; font-weight: bold; }
