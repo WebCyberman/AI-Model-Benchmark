@@ -138,8 +138,8 @@ AI_Model_Benchmark/
 ├── benchmark_worker.py     # Tests séquentiels et évaluation croisée
 ├── database.py             # Accès aux résultats SQLite
 ├── requirements.txt        # Dépendances Python
-├── README.md               # Documentation française
-├── README.en.md            # Documentation anglaise
+├── README.md               # Documentation anglaise
+├── README.fr.md            # Documentation française
 ├── benchmark_v3.sqlite3    # Historique local créé à l'exécution (non publié)
 └── ui/
     ├── __init__.py

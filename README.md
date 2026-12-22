@@ -139,7 +139,7 @@ AI_Model_Benchmark/
 ├── database.py             # SQLite result repository
 ├── requirements.txt        # Python dependencies
 ├── README.md               # Project documentation (language of your choice)
-├── README.en.md            # English documentation
+├── README.fr.md            # French documentation
 ├── benchmark_v3.sqlite3    # Local history; generated at runtime (not committed)
 └── ui/
     ├── __init__.py
